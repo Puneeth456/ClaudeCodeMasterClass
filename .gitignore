@@ -1,0 +1,26 @@
+# Java / Maven
+Seleniumrepo/target/
+Seleniumrepo/*.class
+Seleniumrepo/logs/
+Seleniumrepo/failure_screenshots/
+*.class
+
+# Node / Playwright
+palywright_8_layer/node_modules/
+palywright_8_layer/playwright/.auth/
+palywright_8_layer/test-results/
+palywright_8_layer/playwright-report/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env

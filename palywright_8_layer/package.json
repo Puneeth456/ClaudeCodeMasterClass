@@ -1,0 +1,21 @@
+{
+  "name": "playwright-8-layer",
+  "version": "1.0.0",
+  "description": "8-layer Playwright TypeScript scaffold",
+  "scripts": {
+    "test":          "playwright test",
+    "test:smoke":    "playwright test --grep @smoke",
+    "test:critical": "playwright test --grep @critical",
+    "test:headed":   "playwright test --headed",
+    "test:ui":       "playwright test --ui",
+    "test:debug":    "playwright test --debug",
+    "test:report":   "playwright show-report",
+    "typecheck":     "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "dotenv": "^16.4.0"
+  }
+}

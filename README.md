@@ -10,6 +10,9 @@ A comprehensive learning repository for test automation, featuring both **Seleni
 | `palywright_8_layer/` | 8-layer Playwright TypeScript test framework with Page Objects, fixtures, API mocking, and multi-browser support |
 | `portfolio.html` | Interactive developer portfolio for Puneeth B S |
 | `.claude/commands/` | Claude Code custom commands (e.g., frontend design generator) |
+| `Test_Plan/` | Test plan markdowns and templates for API and functional testing |
+| `output/` | Generated test plan artifacts including DOCX output and generation scripts |
+| `Output2/` | Jira issue tracking output (SCRUM-6) |
 
 ---
 

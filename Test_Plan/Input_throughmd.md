@@ -449,3 +449,7 @@ Team will send different types of documents for Client Approval like below:
 • Reports
 Testing will only continue to the next steps once these approvals are done
 	
+
+
+
+#This is done.

@@ -48,6 +48,8 @@ npm run dev
 npx vercel --prod --scope <your-team>
 ```
 
+> 📄 See [`qa-portfolio/prompt.md`](qa-portfolio/prompt.md) for all prompts used to build and deploy this site.
+
 ---
 
 ## 🧪 Seleniumrepo — Java Automation Framework

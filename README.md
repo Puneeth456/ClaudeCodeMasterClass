@@ -1,17 +1,52 @@
 # ClaudeCodeMasterclass
 
-A comprehensive learning repository for test automation, featuring **Selenium (Java)** and **Playwright (TypeScript)** frameworks, organized into structured learning chapters.
+A comprehensive learning repository for test automation and AI-powered QA, featuring **Selenium (Java)**, **Playwright (TypeScript)**, and a **live QA portfolio website** — by **Puneeth B S**, Senior Quality Analyst.
+
+🌐 **Live Portfolio:** https://qa-portfolio-lilac.vercel.app
+
+---
 
 ## 📁 Repository Structure
 
 | Directory | Description |
 |-----------|-------------|
+| `qa-portfolio/` | **React + TypeScript QA portfolio website** — deployed on Vercel |
 | `Seleniumrepo/` | Enterprise-grade Selenium Java automation framework using TestNG, Maven, Allure, Docker, and CI/CD |
 | `palywright_8_layer/` | 8-layer Playwright TypeScript test framework with Page Objects, fixtures, API mocking, and multi-browser support |
 | `Chapter_01/` | Core Java basics — standalone Java class (`mytest.java`) and interactive developer portfolio (`portfolio.html`) |
 | `Chapter_02_Bug_Report_Test_Plan/` | Bug reporting & test planning — Restful Booker API test plans, Jira output, and generated artifacts |
 | `Chapter_03_Explore/` | Selenium/Playwright exploration — Page Object Model design for SauceDemo (Swag Labs) |
-| `Chapter_04_QA_Portfolio/` | QA portfolio documents — agenda and personal information |
+| `Chapter_04_QA_Portfolio/` | QA portfolio source documents — prompts, personal information, agenda |
+
+---
+
+## 🌐 QA Portfolio Website (`qa-portfolio/`)
+
+**Live:** https://qa-portfolio-lilac.vercel.app
+
+**Tech:** React 18, TypeScript, Vite, Tailwind CSS, react-github-calendar, Vercel
+
+**Sections:**
+- Hero — Name, title, stats, CTAs
+- About — 8+ years experience, expertise cards
+- AI Expertise — 12 AI/ML keywords (CrewAI, LangChain, RAG, MCP, LLM Evals, N8N, etc.)
+- Automation Projects — Playwright TS, Selenium Java, Software Testing repos
+- AI Agents — 6 AI agent projects (RCA bot, Screenshot agent, Self-Healing Playwright, etc.)
+- AI Tools — dflaky.com, evaldog.com, QASKILLS.SH, migration tools
+- Brand Camp — GitHub contribution calendar, streak stats, top languages
+- Contact — LinkedIn, GitHub, email
+
+**Quick start:**
+```bash
+cd qa-portfolio
+npm install
+npm run dev
+```
+
+**Deploy to Vercel:**
+```bash
+npx vercel --prod --scope <your-team>
+```
 
 ---
 
@@ -26,13 +61,14 @@ A comprehensive learning repository for test automation, featuring **Selenium (J
 - Retry analyzer, screenshot capture on failure
 - Data-driven testing via Excel (Apache POI)
 - CI/CD: GitHub Actions, GitLab CI
-- Tested apps: VWO, OrangeHRM, TTA Bank, Katalon Studio, IDrive
 
 **Quick start:**
 ```bash
 cd Seleniumrepo
 mvn clean test -Plocal
 ```
+
+---
 
 ## 🎭 Playwright 8-Layer Framework
 
@@ -61,28 +97,39 @@ npx playwright test
 
 ### Chapter 01 — Core Java & Portfolio
 - `mytest.java` — Simple standalone Java program
-- `portfolio.html` — Interactive developer portfolio with dark/light theme, particle effects, and custom cursor
+- `portfolio.html` — Interactive developer portfolio with dark/light theme
 
 ### Chapter 02 — Bug Reports & Test Plans
 - `Input_Test_Plan/` — Restful Booker API test plan markdown and DOCX template
 - `JiraOutput/` — Jira issue tracking output (SCRUM-6)
-- `output/testplan/` — Generated test plan artifacts and DOCX generation scripts
+- `output/testplan/` — Generated test plan artifacts
 
 ### Chapter 03 — Selenium/Playwright Exploration
 - `pom.md` — Page Object Model guide for SauceDemo login page with Playwright TypeScript implementation
 
 ### Chapter 04 — QA Portfolio
-- `Agenda.md` — QA portfolio agenda document
-- `Myinformation.md` — Personal information document
+- `Myinformation.md` — Personal information and portfolio requirements
+- `Agenda_Prompt.md` — Portfolio build prompt used with Claude Code
+- `prompt.md` — All Claude Code session prompts used to build this project
 
 ---
 
-## 🛠️ Claude Code Commands
+## 🛠️ Claude Code Plugins & Tools Used
 
-- `install-frontend_design` — Generates production-ready HTML/CSS frontends from wireframe descriptions
+| Tool | Purpose |
+|------|---------|
+| ECC (everything-claude-code) | 271 skills, 67 agents installed globally |
+| Caveman mode | Token compression (~75% reduction) |
+| `install-frontend_design` skill | Frontend HTML/CSS generation |
+| `playwright-e2e` skill | Playwright test patterns |
+| `test-plan` skill | Formal test plan generation |
+| `bug_report` skill | Structured bug report creation |
 
 ---
 
 ### 📧 Contact
 
-**Puneeth B S** — gowdapuneeth1991@gmail.com
+**Puneeth B S** — Senior Quality Analyst  
+GitHub: [Puneeth456](https://github.com/Puneeth456)  
+LinkedIn: [puneeth-b-s-b5478a18b](https://www.linkedin.com/in/puneeth-b-s-b5478a18b/)  
+Email: gowdapuneeth1991@gmail.com
